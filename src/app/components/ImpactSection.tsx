@@ -11,28 +11,28 @@ type Stat = {
 
 const STATS: Stat[] = [
   {
-    value: 500,
+    value: 15,
     suffix: '+',
     label: 'Toneladas',
-    detail: 'Residuos procesados mensualmente',
+    detail: 'De residuos procesados en nuestro primer trimestre',
   },
   {
-    value: 95,
+    value: 65,
     suffix: '%',
     label: 'Reducción',
-    detail: 'De residuos enviados a vertederos',
+    detail: 'De residuos desviados de vertederos en Cusco',
   },
   {
     value: 2,
     suffix: '',
     label: 'Productos',
-    detail: 'Líneas premium activas en tienda',
+    detail: 'Líneas activas para huertos y pequeños productores',
   },
   {
-    value: 100,
+    value: 80,
     suffix: '%',
-    label: 'Orgánico',
-    detail: 'Compromiso con certificación ecológica',
+    label: 'Proceso',
+    detail: 'Certificación orgánica en tramitación',
   },
 ]
 
