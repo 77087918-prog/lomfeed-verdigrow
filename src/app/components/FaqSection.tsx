@@ -9,28 +9,28 @@ type FaqItem = {
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    q: '¿Cuál es el volumen mínimo de pedido para clientes B2B?',
-    a: 'Para VerdiGrow Humus y LomFeed Protein Meal el pedido mínimo es de 500 kg por entrega. Para RedWing Live Worms trabajamos por millar con un mínimo de 5 millares. Contáctanos para negociar contratos de suministro continuo con condiciones especiales.',
+    q: '¿Cuál es el volumen mínimo de compra?',
+    a: 'Para humus premium trabajamos desde 25 kg en tienda y desde 500 kg para pedidos de volumen. Para lombrices rojas vendemos por millar, con mínimo de 1 millar en tienda y escalado para producción continua.',
   },
   {
     q: '¿Los productos cuentan con análisis de laboratorio certificados?',
-    a: 'Sí. Cada lote incluye ficha técnica con análisis bromatológico realizado en el laboratorio de la Universidad Continental. Verificamos nitrógeno total, fósforo, potasio, materia orgánica y ausencia de patógenos. Disponible bajo solicitud comercial.',
+    a: 'Sí. Cada lote de humus incluye ficha técnica con parámetros de materia orgánica, pH y humedad. Las lombrices se entregan con protocolo de manejo y trazabilidad de origen.',
   },
   {
     q: '¿Ofrecen muestras técnicas antes de formalizar una compra?',
-    a: 'Enviamos kits de muestra de 2 kg para VerdiGrow y LomFeed a compradores calificados con operación agrícola o agroindustrial verificable. El costo del envío corre por cuenta del solicitante. Solicitar vía formulario de consulta B2B.',
+    a: 'Sí. Podemos enviar kits de prueba de humus y lotes pequeños de lombrices para validación en campo. El costo de envío se coordina según ciudad de destino.',
   },
   {
-    q: '¿Realizan envíos a nivel nacional e internacional?',
-    a: 'Operamos distribución a nivel nacional desde Huancayo. Para exportación tenemos experiencia en despachos fitosanitarios hacia Bolivia y Ecuador. Los plazos, embalaje y documentación se coordinan caso a caso según el destino y volumen.',
+    q: '¿Realizan envíos a nivel nacional?',
+    a: 'Sí, despachamos desde Huancayo hacia todo el Perú. El tiempo de entrega depende del volumen, tipo de producto y destino final.',
   },
   {
-    q: '¿Cuáles son las condiciones de pago para empresas?',
-    a: 'Aceptamos transferencia bancaria, carta de crédito y pago contra entrega para pedidos locales. Clientes con contrato de suministro mensual pueden acceder a crédito 30/60 días previa evaluación. Emitimos facturas electrónicas y guías de remisión.',
+    q: '¿Cuáles son los métodos de pago?',
+    a: 'La tienda demo simula la compra en front-end. En operación real trabajamos con transferencia bancaria, Yape/Plin y facturación para empresas según evaluación comercial.',
   },
   {
-    q: '¿Qué distingue a VerdiGrow Humus de otros fertilizantes orgánicos del mercado?',
-    a: 'A diferencia de compost convencional, VerdiGrow proviene de vermicompostaje controlado con Eisenia foetida, lo que produce humus con mayor densidad microbiana, pH estabilizado y concentración de ácidos húmicos superior al 18%. Además contamos con trazabilidad completa de insumo a producto final.',
+    q: '¿Qué diferencia al humus de Q\'omer Allpa?',
+    a: 'Nuestro humus proviene de vermicompostaje controlado con Eisenia foetida, logrando mejor estabilidad biológica y alta actividad microbiana. Cada lote conserva trazabilidad desde el insumo hasta la entrega.',
   },
 ]
 
@@ -78,7 +78,7 @@ export function FaqSection() {
           <p className="eyebrow">Preguntas Frecuentes</p>
           <h2 className="section-title">Lo que los compradores preguntan</h2>
           <p className="section-subtitle">
-            Respuestas claras para compradores mayoristas, distribuidores y empresas agropecuarias.
+            Respuestas claras para compras directas, pedidos por volumen y logística en Perú.
           </p>
         </Reveal>
 

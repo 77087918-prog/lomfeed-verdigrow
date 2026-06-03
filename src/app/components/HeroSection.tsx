@@ -24,17 +24,16 @@ export function HeroSection() {
         <Reveal className="mx-auto max-w-5xl" as="section">
           <div className="hero-glass rounded-2xl px-6 py-8 text-center sm:px-10 sm:py-10">
             <span className="inline-flex rounded-full bg-[var(--color-forest-green)] px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-white">
-              Universidad Continental Research Project
+              Q´omer Allpa · Tierra Verde
             </span>
 
             <h1 className="font-heading mt-6 text-4xl font-bold leading-[1.04] tracking-[-0.02em] text-[var(--color-forest-green)] sm:text-5xl lg:text-[3.6rem]">
-              De Residuos a Recursos Premium
+              De la tierra al cultivo, con ciencia local
             </h1>
 
             <p className="body-copy mx-auto mt-6 max-w-xl text-lg leading-relaxed">
-              Transformamos desechos organicos del Mercado Avelino en soluciones
-              de alto valor para agricultura y nutricion animal con estandar
-              tecnico comercial.
+              Producimos humus premium y lombrices rojas para agricultores, viveros
+              y hogares en todo el Peru, con procesos tecnicos y enfoque sostenible.
             </p>
 
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
@@ -57,15 +56,15 @@ export function HeroSection() {
             <div className="mt-8 grid gap-3 text-left sm:grid-cols-3">
               <article className="trust-chip">
                 <ShieldCheck size={16} />
-                <span>Respaldo universitario verificable</span>
+                <span>Producción local con trazabilidad</span>
               </article>
               <article className="trust-chip">
                 <FlaskConical size={16} />
-                <span>Protocolos de bio-refinado controlado</span>
+                <span>Procesos biológicos controlados</span>
               </article>
               <article className="trust-chip">
                 <Sprout size={16} />
-                <span>Modelo circular listo para escala B2B</span>
+                <span>Modelo circular para campo y hogar</span>
               </article>
             </div>
           </div>

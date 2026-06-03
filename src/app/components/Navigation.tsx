@@ -8,7 +8,13 @@ const NAV_ITEMS = [
   { id: 'contacto', label: 'Contacto' },
 ]
 
-export function Navigation() {
+type NavigationProps = {
+  compact?: boolean
+  primaryLabel?: string
+  onPrimaryAction?: () => void
+}
+
+export function Navigation({ compact = false, primaryLabel = 'Tienda y Pedidos', onPrimaryAction }: NavigationProps) {
   const [scrolled, setScrolled] = useState(false)
   const [active, setActive] = useState('inicio')
   const [open, setOpen] = useState(false)
@@ -69,86 +75,103 @@ export function Navigation() {
           'fixed inset-x-0 top-0 z-50 transition-all duration-300',
           scrolled
             ? 'border-b border-black/5 bg-white/78 shadow-[0_10px_30px_rgba(11,28,20,0.10)] backdrop-blur-xl'
-            : 'bg-transparent',
+            : 'border-b border-white/10 bg-black/30 shadow-[0_4px_24px_rgba(0,0,0,0.18)] backdrop-blur-md',
         ].join(' ')}
       >
-      <nav className="mx-auto flex h-20 max-w-[1200px] items-center justify-between px-5 md:px-8">
-        <button
-          type="button"
-          onClick={() => scrollToSection('inicio')}
-          className="font-heading inline-flex items-center gap-2 text-lg font-bold tracking-tight text-[var(--color-forest-green)]"
-        >
-          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--color-forest-green)]">
-            <Leaf size={15} className="text-white" />
-          </span>
-          LomFeed & VerdiGrow
-        </button>
-
-        <ul className="hidden items-center gap-7 md:flex">
-          {NAV_ITEMS.map((item) => (
-            <li key={item.id}>
-              <button
-                type="button"
-                onClick={() => scrollToSection(item.id)}
-                className={[
-                  'relative text-sm font-semibold transition-all duration-200 hover:text-[var(--color-warm-earth)]',
-                  active === item.id
-                    ? 'text-[var(--color-warm-earth)] after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:w-full after:rounded-full after:bg-[var(--color-warm-earth)] after:content-[""]'
-                    : 'text-[var(--color-forest-green)]',
-                ].join(' ')}
-              >
-                {item.label}
-              </button>
-            </li>
-          ))}
-        </ul>
-
-        <div className="hidden md:block">
+        <nav className="mx-auto flex h-20 max-w-[1200px] items-center justify-between px-5 md:px-8">
           <button
             type="button"
-            onClick={() => scrollToSection('contacto')}
-            className="btn-primary"
+            onClick={() => scrollToSection('inicio')}
+            className={[
+              'font-heading inline-flex items-center gap-2 text-lg font-bold tracking-tight transition-colors duration-300',
+              scrolled ? 'text-[var(--color-forest-green)]' : 'text-white',
+            ].join(' ')}
           >
-            Consulta B2B
+            <span className={[
+              'flex h-8 w-8 items-center justify-center rounded-full transition-colors duration-300',
+              scrolled ? 'bg-[var(--color-forest-green)]' : 'bg-white/20 ring-1 ring-white/40',
+            ].join(' ')}>
+              <Leaf size={15} className="text-white" />
+            </span>
+            Q´omer Allpa
           </button>
-        </div>
 
-        <button
-          type="button"
-          className="rounded-lg p-2 text-[var(--color-forest-green)] md:hidden"
-          onClick={() => setOpen((current) => !current)}
-          aria-label="Abrir menu"
-          aria-expanded={open}
-        >
-          {open ? <X size={20} /> : <Menu size={20} />}
-        </button>
-      </nav>
+          {!compact && (
+            <ul className="hidden items-center gap-7 md:flex">
+              {NAV_ITEMS.map((item) => (
+                <li key={item.id}>
+                  <button
+                    type="button"
+                    onClick={() => scrollToSection(item.id)}
+                    className={[
+                      'relative text-sm font-semibold transition-all duration-200',
+                      scrolled
+                        ? active === item.id
+                          ? 'text-[var(--color-warm-earth)] hover:text-[var(--color-warm-earth)] after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:w-full after:rounded-full after:bg-[var(--color-warm-earth)] after:content-[""]'
+                          : 'text-[var(--color-forest-green)] hover:text-[var(--color-warm-earth)]'
+                        : active === item.id
+                          ? 'text-white/90 hover:text-white after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:w-full after:rounded-full after:bg-white/70 after:content-[""]'
+                          : 'text-white/80 hover:text-white',
+                    ].join(' ')}
+                  >
+                    {item.label}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
 
-      {open && (
-        <div className="border-t border-black/10 bg-white px-5 py-4 md:hidden">
-          <ul className="flex flex-col gap-3">
-            {NAV_ITEMS.map((item) => (
-              <li key={item.id}>
-                <button
-                  type="button"
-                  onClick={() => scrollToSection(item.id)}
-                  className="w-full rounded-md px-2 py-2 text-left text-sm font-semibold text-[var(--color-forest-green)]"
-                >
-                  {item.label}
-                </button>
-              </li>
-            ))}
-          </ul>
-          <button
-            type="button"
-            onClick={() => scrollToSection('contacto')}
-            className="btn-primary mt-4 w-full"
-          >
-            Consulta B2B
-          </button>
-        </div>
-      )}
-    </header>
+          <div className="hidden md:block">
+            <button
+              type="button"
+              onClick={onPrimaryAction ?? (() => scrollToSection('contacto'))}
+              className="btn-primary"
+            >
+              {primaryLabel}
+            </button>
+          </div>
+
+          {!compact && (
+            <button
+              type="button"
+              className={[
+                'rounded-lg p-2 md:hidden transition-colors duration-300',
+                scrolled ? 'text-[var(--color-forest-green)]' : 'text-white',
+              ].join(' ')}
+              onClick={() => setOpen((current) => !current)}
+              aria-label="Abrir menu"
+              aria-expanded={open}
+            >
+              {open ? <X size={20} /> : <Menu size={20} />}
+            </button>
+          )}
+        </nav>
+
+        {open && !compact && (
+          <div className="border-t border-black/10 bg-white px-5 py-4 md:hidden">
+            <ul className="flex flex-col gap-3">
+              {NAV_ITEMS.map((item) => (
+                <li key={item.id}>
+                  <button
+                    type="button"
+                    onClick={() => scrollToSection(item.id)}
+                    className="w-full rounded-md px-2 py-2 text-left text-sm font-semibold text-[var(--color-forest-green)]"
+                  >
+                    {item.label}
+                  </button>
+                </li>
+              ))}
+            </ul>
+            <button
+              type="button"
+              onClick={onPrimaryAction ?? (() => scrollToSection('contacto'))}
+              className="btn-primary mt-4 w-full"
+            >
+              {primaryLabel}
+            </button>
+          </div>
+        )}
+      </header>
     </>
   )
 }

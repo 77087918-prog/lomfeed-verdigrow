@@ -22,19 +22,19 @@ export function FinalCtaSection() {
           <div>
             <p className="eyebrow mb-3 text-[var(--color-soft-sand)]/85">Siguiente Paso Comercial</p>
             <h2 className="font-heading text-3xl font-bold leading-[1.15] text-white md:text-[2.2rem]">
-              Solicite una Reunión Técnica con Nuestro Equipo B2B
+              ¿Necesitas una asesoría para elegir el producto ideal?
             </h2>
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-white/85 md:text-base">
-              Diseñamos propuestas de suministro según su operación, capacidad y objetivos de sostenibilidad.
+              Te ayudamos a elegir entre humus y lombrices según cultivo, volumen y tipo de suelo.
             </p>
           </div>
 
           <div className="flex flex-col items-stretch gap-3 sm:flex-row">
             <button type="button" className="cta-btn-main" onClick={goToContact}>
-              Agendar Reunión <CalendarCheck2 size={17} />
+              Agendar asesoría <CalendarCheck2 size={17} />
             </button>
             <button type="button" className="cta-btn-alt" onClick={goToContact}>
-              Solicitar Cotización <ArrowRight size={17} />
+              Ir a contacto rápido <ArrowRight size={17} />
             </button>
           </div>
         </Reveal>

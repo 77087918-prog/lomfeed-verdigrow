@@ -5,7 +5,7 @@ import { Reveal } from './Reveal'
 const POINTS = [
   {
     icon: GraduationCap,
-    text: 'Investigacion aplicada respaldada por la Universidad Continental.',
+    text: 'Investigación aplicada respaldada por la Universidad Continental.',
   },
   {
     icon: Award,
@@ -13,7 +13,7 @@ const POINTS = [
   },
   {
     icon: Users,
-    text: 'Equipo interdisciplinario en agronomia, biotecnologia e ingenieria.',
+    text: 'Equipo interdisciplinario en agronomía, biotecnología e ingeniería.',
   },
 ]
 
@@ -26,15 +26,14 @@ export function AcademicSection() {
             Respaldo Institucional
           </span>
 
-          <h2 className="section-title mt-5 text-left">Universidad Continental Research</h2>
+          <h2 className="section-title mt-5 text-left">Investigación aplicada en suelos vivos</h2>
 
           <p className="body-copy mt-5">
-            LomFeed & VerdiGrow nace como iniciativa de investigacion de la
-            Universidad Continental para convertir desechos organicos en recursos
-            premium con enfoque de economia circular.
+            Q´omer Allpa nace como iniciativa de investigación para convertir
+            residuos orgánicos en recursos premium con enfoque de economía circular.
           </p>
           <p className="body-copy mt-4">
-            Nuestro modelo integra laboratorio, validacion en campo y ejecucion
+            Nuestro modelo integra laboratorio, validación en campo y ejecución
             comercial para garantizar soluciones confiables para productores,
             distribuidores e industrias aliadas.
           </p>
@@ -59,7 +58,7 @@ export function AcademicSection() {
             <ImageWithFallback
               src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=1200&q=80"
               fallback="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
-              alt="Laboratorio de investigacion"
+              alt="Laboratorio de investigación"
               className="aspect-[4/3] w-full object-cover"
             />
           </div>

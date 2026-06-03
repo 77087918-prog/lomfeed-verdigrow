@@ -4,21 +4,21 @@ import { Reveal } from './Reveal'
 const STEPS = [
   {
     icon: Leaf,
-    title: 'Recoleccion Inteligente',
+    title: 'Recolección Inteligente',
     description:
-      'Recuperamos materia organica seleccionada del Mercado Avelino bajo protocolos de trazabilidad y calidad.',
+      'Recuperamos materia orgánica seleccionada del Mercado Vinocanchon Cusco bajo protocolos de trazabilidad y calidad.',
   },
   {
     icon: Factory,
-    title: 'Bio-refinado Controlado',
+    title: 'Bio-refinado controlado',
     description:
-      'Aplicamos tecnicas de bio-conversion y estabilizacion con supervision academica para elevar valor nutricional.',
+      'Aplicamos técnicas de bio-conversión y estabilización con supervisión técnica para elevar valor agronómico.',
   },
   {
     icon: Package,
-    title: 'Productos Premium',
+    title: 'Tienda y despacho',
     description:
-      'Convertimos residuos en lineas comerciales listas para B2B y B2C con estandares consistentes de desempeno.',
+      'Convertimos residuos en productos listos para compra directa y pedidos por volumen con estándares consistentes.',
   },
 ]
 
@@ -28,10 +28,10 @@ export function ProcessSection() {
       <div className="mx-auto max-w-[1200px]">
         <Reveal className="section-head mx-auto max-w-3xl text-center" as="section">
           <p className="eyebrow">Modelo Circular</p>
-          <h2 className="section-title">Nuestro Proceso de Transformacion</h2>
+          <h2 className="section-title">Nuestro proceso de transformación</h2>
           <p className="section-subtitle">
-            Conectamos economia circular, ciencia aplicada y ejecucion industrial
-            para crear recursos ecologicos de alto impacto.
+            Conectamos economía circular, ciencia aplicada y ejecución operativa
+            para crear recursos ecológicos de alto impacto.
           </p>
         </Reveal>
 

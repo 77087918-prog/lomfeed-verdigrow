@@ -19,20 +19,20 @@ const STATS: Stat[] = [
   {
     value: 95,
     suffix: '%',
-    label: 'Reduccion',
+    label: 'Reducción',
     detail: 'De residuos enviados a vertederos',
   },
   {
-    value: 3,
+    value: 2,
     suffix: '',
     label: 'Productos',
-    detail: 'Lineas premium desarrolladas',
+    detail: 'Líneas premium activas en tienda',
   },
   {
     value: 100,
     suffix: '%',
-    label: 'Organico',
-    detail: 'Compromiso con certificacion ecologica',
+    label: 'Orgánico',
+    detail: 'Compromiso con certificación ecológica',
   },
 ]
 
@@ -91,7 +91,7 @@ export function ImpactSection() {
         <Reveal className="section-head mx-auto max-w-3xl" as="section">
           <p className="eyebrow !text-[var(--color-warm-earth)]">Impacto Medible</p>
           <h2 className="section-title !text-[var(--color-soft-sand)]">Nuestro Impacto</h2>
-          <p className="section-subtitle !text-white/60">Diferenciadores que nos hacen unicos</p>
+          <p className="section-subtitle !text-white/60">Diferenciadores que nos hacen únicos</p>
         </Reveal>
 
         <div ref={ref as never} className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">

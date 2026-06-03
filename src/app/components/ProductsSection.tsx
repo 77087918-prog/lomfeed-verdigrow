@@ -1,12 +1,14 @@
-import { CheckCircle2, Download } from 'lucide-react'
+import { ArrowRight, CheckCircle2, Leaf } from 'lucide-react'
 import { ImageWithFallback } from './ImageWithFallback'
 import { Reveal } from './Reveal'
 
 type Product = {
+  id: string
   name: string
   badge: string
   description: string
-  price: string
+  priceFrom: number
+  unit: string
   image: string
   fallback: string
   features: string[]
@@ -15,74 +17,64 @@ type Product = {
 
 const PRODUCTS: Product[] = [
   {
-    name: 'VerdiGrow Humus Premium',
-    badge: 'Fertilizante Orgánico',
+    id: 'humus',
+    name: 'Humus Premium Q´omer',
+    badge: 'Fertilizante orgánico',
     description:
-      'Humus bioactivo de alta pureza para mejorar estructura de suelo, retención hídrica y respuesta agronómica.',
-    price: 'Desde $XX.XX / kg',
+      'Humus bioactivo de alta pureza para mejorar estructura del suelo, retención hídrica y vigor radicular. Disponible en bolsas de 5 kg hasta sacos de 100 kg.',
+    priceFrom: 18,
+    unit: 'bolsa 5 kg',
     image:
       'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1200&q=80',
     fallback:
       'https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1200&q=80',
     features: [
-      'Alta concentracion de nutrientes',
+      'Alta concentración de nutrientes',
       'pH balanceado para cultivos sensibles',
-      'Certificacion organica en proceso',
+      'Producción local con trazabilidad',
     ],
-    valueTags: ['Alta pureza', 'I+D validado', 'Escalable B2B'],
+    valueTags: ['Suelo vivo', 'Rendimiento estable', 'Producción peruana'],
   },
   {
-    name: 'LomFeed Protein Meal',
-    badge: 'Proteína Animal',
+    id: 'lombrices',
+    name: 'Lombrices rojas californianas',
+    badge: 'Lombriz viva',
     description:
-      'Harina proteica premium para formulaciones técnicas con alta biodisponibilidad y perfil aminoacídico estable.',
-    price: 'Desde $XX.XX / kg',
+      'Lote vivo Eisenia foetida para compostaje acelerado, vermicultura y producción continua de humus. Desde 500 g hasta 10 millares, entregados en sustrato húmedo.',
+    priceFrom: 28,
+    unit: '500 gramos',
     image:
-      'https://images.unsplash.com/photo-1590013330451-3946e83e039c?auto=format&fit=crop&w=1200&q=80',
-    fallback:
-      'https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=1200&q=80',
-    features: [
-      '65% proteina promedio',
-      'Aminoácidos esenciales completos',
-      'Digestibilidad superior comprobada',
-    ],
-    valueTags: ['Perfil tecnico', 'Control nutricional', 'Supply estable'],
-  },
-  {
-    name: 'RedWing Live Worms',
-    badge: 'Lombriz Viva',
-    description:
-      'Lote vivo Eisenia foetida de genetica seleccionada para compostaje acelerado y produccion continua.',
-    price: 'Desde $XX.XX / millar',
-    image:
-      'https://images.unsplash.com/photo-1617957743096-5f7a1f8b6f8b?auto=format&fit=crop&w=1200&q=80',
-    fallback:
       'https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?auto=format&fit=crop&w=1200&q=80',
+    fallback:
+      'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80',
     features: [
-      'Eisenia foetida certificada',
-      'Alta tasa de reproduccion',
-      'Adaptabilidad climatica demostrada',
+      'Alta tasa de reproducción',
+      'Adaptación al clima de la sierra y costa',
+      'Selección técnica por rendimiento',
     ],
-    valueTags: ['Genetica seleccionada', 'Alto rendimiento', 'Produccion continua'],
+    valueTags: ['Compostaje rápido', 'Ecosistema activo', 'Base para humus'],
   },
 ]
 
-export function ProductsSection() {
+export function ProductsSection({ onGoToStore }: { onGoToStore: () => void }) {
   return (
-    <section id="productos" className="section-padding bg-[var(--color-soft-sand)] px-5 sm:px-8">
+    <section
+      id="productos"
+      className="section-padding soil-pattern bg-[var(--color-soft-sand)] px-5 sm:px-8"
+    >
       <div className="mx-auto max-w-[1200px]">
         <Reveal className="section-head mx-auto max-w-3xl text-center" as="section">
-          <p className="eyebrow">Línea Comercial</p>
-          <h2 className="section-title">Catálogo de Productos Premium</h2>
+          <p className="eyebrow">Nuestros productos</p>
+          <h2 className="section-title">Dos productos, una misión</h2>
           <p className="section-subtitle">
-            Soluciones ecológicas desarrolladas para rendimiento productivo,
-            calidad constante y escala comercial.
+            Humus bioactivo y lombrices vivas para transformar tu suelo y hacer
+            crecer tu cultivo desde adentro.
           </p>
         </Reveal>
 
-        <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
+        <div className="grid gap-7 md:grid-cols-2">
           {PRODUCTS.map((product, index) => (
-            <Reveal key={product.name} delay={index * 120} className="h-full">
+            <Reveal key={product.id} delay={index * 120} className="h-full">
               <article className="product-card h-full overflow-hidden rounded-xl bg-white">
                 <div className="relative aspect-video overflow-hidden">
                   <ImageWithFallback
@@ -102,9 +94,7 @@ export function ProductsSection() {
                     {product.name}
                   </h3>
 
-                  <p className="body-copy mt-3 line-clamp-3">
-                    {product.description}
-                  </p>
+                  <p className="body-copy mt-3 line-clamp-3">{product.description}</p>
 
                   <div className="mt-4 flex flex-wrap gap-2">
                     {product.valueTags.map((tag) => (
@@ -126,13 +116,21 @@ export function ProductsSection() {
                     ))}
                   </ul>
 
-                  <div className="mt-auto pt-7">
-                    <p className="text-lg font-bold text-[var(--color-warm-earth)]">
-                      {product.price}
-                    </p>
-
-                    <button type="button" className="btn-primary mt-4 w-full">
-                      Solicitar Cotización
+                  <div className="mt-auto flex items-end justify-between gap-4 pt-7">
+                    <div>
+                      <p className="text-lg font-bold text-[var(--color-warm-earth)]">
+                        Desde S/ {product.priceFrom.toFixed(2)}
+                      </p>
+                      <p className="text-xs text-[var(--color-text-secondary)]">
+                        por {product.unit}
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={onGoToStore}
+                      className="btn-primary inline-flex items-center gap-2"
+                    >
+                      Comprar <ArrowRight size={15} />
                     </button>
                   </div>
                 </div>
@@ -141,27 +139,25 @@ export function ProductsSection() {
           ))}
         </div>
 
-        {/* Catalog download CTA */}
-        <Reveal className="mt-12 flex flex-col items-center gap-3 text-center">
-          <p className="text-sm text-[var(--color-text-secondary)]">
-            ¿Querés conocer especificaciones técnicas completas, fichas de seguridad y condiciones B2B?
-          </p>
-          <a
-            href="/catalogo-lomfeed-verdigrow.pdf"
-            download
-            onClick={(e) => {
-              e.preventDefault()
-              const el = document.getElementById('contacto')
-              if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 76, behavior: 'smooth' })
-            }}
-            className="inline-flex items-center gap-2 rounded-xl border border-[var(--color-forest-green)] px-6 py-3 text-sm font-semibold text-[var(--color-forest-green)] transition-all duration-200 hover:bg-[var(--color-forest-green)] hover:text-white"
+        {/* CTA strip */}
+        <Reveal className="mt-10 overflow-hidden rounded-2xl bg-[var(--color-forest-green)] px-6 py-7 text-center text-white sm:flex sm:items-center sm:gap-6 sm:text-left">
+          <div className="sm:flex-1">
+            <p className="font-heading inline-flex items-center gap-2 text-xl font-bold">
+              <Leaf size={18} />
+              Pack Iniciador de Vermicultura
+            </p>
+            <p className="mt-1 text-sm text-white/75">
+              Combina Humus 5 kg + Lombrices 500 g para empezar tu compostero en
+              casa. Disponible en la tienda.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={onGoToStore}
+            className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[var(--color-soft-sand)] px-5 py-3 text-sm font-bold text-[var(--color-forest-green)] transition-colors hover:bg-white sm:mt-0 sm:shrink-0"
           >
-            <Download size={16} />
-            Descargar Catálogo Técnico PDF
-          </a>
-          <p className="text-xs text-[var(--color-text-secondary)]/60">
-            Completá el formulario y te enviamos el catálogo completo por email.
-          </p>
+            Ver en tienda <ArrowRight size={14} />
+          </button>
         </Reveal>
       </div>
     </section>

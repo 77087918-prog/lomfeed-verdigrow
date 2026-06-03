@@ -2,33 +2,33 @@ import { Reveal } from './Reveal'
 
 const TEAM = [
   {
-    name: 'Dr. Carlos Mendoza',
-    role: 'Director Científico',
-    spec: 'PhD Biología del Suelo · Universidad Continental',
+    name: 'Rodriguez Escobedo Paola Berenice',
+    role: 'Impacto Social',
+    spec: 'Gestión social y vinculación comunitaria · Economía circular en Cusco',
     photo:
       'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face&auto=format',
     delay: 0,
   },
   {
-    name: 'Ing. Valeria Torres',
-    role: 'Gerente B2B & Comercial',
-    spec: 'Ingeniería Ambiental · 8 años en agroindustria',
+    name: 'Cespedes Galiano Absalón',
+    role: 'Marketing',
+    spec: 'Estrategia digital y posicionamiento de marca · Mercados agroecológicos andinos',
     photo:
       'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face&auto=format',
     delay: 80,
   },
   {
-    name: 'MSc. Andrea Huanca',
-    role: 'Investigadora Principal',
-    spec: 'Lombricultura aplicada · Biología Molecular',
+    name: 'Quispe Palomino Sara Mercedes',
+    role: 'Finanzas',
+    spec: 'Gestión financiera y modelos de negocio sostenible · Emprendimiento rural',
     photo:
       'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face&auto=format',
     delay: 160,
   },
   {
-    name: 'Ing. Diego Ríos',
-    role: 'Coordinador de Calidad',
-    spec: 'Certificaciones ISO · Trazabilidad de procesos',
+    name: 'Corrales Juarez Luis Enrique',
+    role: 'Operaciones',
+    spec: 'Producción de humus y lombricompost · Control de calidad y logística',
     photo:
       'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face&auto=format',
     delay: 240,
