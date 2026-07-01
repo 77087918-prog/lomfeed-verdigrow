@@ -39,7 +39,7 @@ export function HeroSection() {
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
               <button
                 type="button"
-                className="btn-primary inline-flex items-center justify-center gap-2"
+                className="btn-accent inline-flex items-center justify-center gap-2"
                 onClick={() => goTo('productos')}
               >
                 Explorar Productos <ArrowRight size={16} />

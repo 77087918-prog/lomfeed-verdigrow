@@ -2,6 +2,8 @@
   --color-forest-green: #1b4332;
   --color-warm-earth: #7f5539;
   --color-soft-sand: #f4f1de;
+  --color-terracotta: #c15f3c;
+  --color-terracotta-dark: #a54c2d;
   --color-background: #ffffff;
   --color-text-primary: #1b4332;
   --color-text-secondary: #6e513d;
@@ -156,6 +158,25 @@ body {
   cursor: progress;
 }
 
+.btn-accent {
+  border: none;
+  border-radius: 10px;
+  background: var(--color-terracotta);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.95rem 1.6rem;
+  cursor: pointer;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, background-color 0.28s ease;
+  box-shadow: 0 10px 24px rgba(165, 76, 45, 0.32);
+}
+
+.btn-accent:hover {
+  transform: translateY(-2px) scale(1.02);
+  background-color: var(--color-terracotta-dark);
+  box-shadow: 0 14px 30px rgba(165, 76, 45, 0.4);
+}
+
 .btn-outline {
   border: 1.5px solid var(--color-warm-earth);
   border-radius: 10px;
@@ -195,7 +216,13 @@ body {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(244, 241, 222, 0.15), rgba(244, 241, 222, 0.78));
+  background: linear-gradient(
+    180deg,
+    rgba(27, 67, 50, 0.1) 0%,
+    rgba(244, 241, 222, 0.12) 42%,
+    rgba(27, 67, 50, 0.55) 88%,
+    rgba(20, 51, 38, 0.82) 100%
+  );
   pointer-events: none;
 }
 
