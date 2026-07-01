@@ -67,7 +67,7 @@ function CountUp({ value, suffix, active }: { value: number; suffix: string; act
   return (
     <p className="font-heading text-5xl font-bold text-[var(--color-soft-sand)] md:text-6xl">
       {number}
-      <span className="ml-1 text-2xl text-[var(--color-warm-earth)] md:text-3xl">{suffix}</span>
+      <span className="ml-1 text-2xl text-[var(--color-terracotta)] md:text-3xl">{suffix}</span>
     </p>
   )
 }
@@ -89,7 +89,7 @@ export function ImpactSection() {
 
       <div className="mx-auto max-w-[1200px]">
         <Reveal className="section-head mx-auto max-w-3xl" as="section">
-          <p className="eyebrow !text-[var(--color-warm-earth)]">Impacto Medible</p>
+          <p className="eyebrow !text-[var(--color-terracotta)]">Impacto Medible</p>
           <h2 className="section-title !text-[var(--color-soft-sand)]">Nuestro Impacto</h2>
           <p className="section-subtitle !text-white/60">Diferenciadores que nos hacen únicos</p>
         </Reveal>
