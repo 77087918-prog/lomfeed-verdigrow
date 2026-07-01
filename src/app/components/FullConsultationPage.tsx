@@ -145,8 +145,8 @@ export function FullConsultationPage({ onBack }: FullConsultationPageProps) {
                     {...register('producto', { required: 'Selecciona un producto' })}
                   >
                     <option value="">Selecciona una opción</option>
-                    <option value="humus">Humus premium</option>
-                    <option value="lombrices">Lombrices rojas</option>
+                    <option value="humus">Humus de Lombriz</option>
+                    <option value="lombrices">Lombrices Secas</option>
                   </select>
                   {errors.producto && <small>{errors.producto.message}</small>}
                 </label>

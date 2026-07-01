@@ -10,7 +10,7 @@ type FaqItem = {
 const FAQ_ITEMS: FaqItem[] = [
   {
     q: '¿Cuál es el volumen mínimo de compra?',
-    a: 'Para humus premium trabajamos desde 25 kg en tienda y desde 500 kg para pedidos de volumen. Para lombrices rojas vendemos por millar, con mínimo de 1 millar en tienda y escalado para producción continua.',
+    a: 'Para humus trabajamos desde 25 kg en tienda y desde 500 kg para pedidos de volumen. Para las Lombrices Secas trabajamos desde envases de 250 g en tienda y presentaciones de mayor volumen para pedidos frecuentes.',
   },
   {
     q: '¿Los productos cuentan con análisis de laboratorio certificados?',

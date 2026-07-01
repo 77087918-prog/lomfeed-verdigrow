@@ -18,7 +18,7 @@ const REVIEWS: Review[] = [
     role: 'Estudiante, UNSAAC Cusco',
     rating: 5,
     text: 'Encontré Q´omer Allpa cuando buscaba opciones sostenibles para mi huerto casero. El servicio es personal y los chicos saben mucho. Ya voy en mi segundo pedido.',
-    product: 'Humus Premium Q´omer',
+    product: 'Humus de Lombriz',
     color: 'bg-emerald-100 text-emerald-800',
   },
   {
@@ -36,7 +36,7 @@ const REVIEWS: Review[] = [
     role: 'Comerciante local, San Blas',
     rating: 5,
     text: 'Me encanta apoyar negocios locales de estudiantes universitarios. El humus es de buena calidad y tienen mucha pasión por lo que hacen. Voy a seguir comprando.',
-    product: 'Humus Premium Q´omer',
+    product: 'Humus de Lombriz',
     color: 'bg-sky-100 text-sky-800',
   },
   {
@@ -45,7 +45,7 @@ const REVIEWS: Review[] = [
     role: 'Agricultor, Machu Picchu',
     rating: 4,
     text: 'Llevo un mes usando el humus. Los resultados están siendo buenos, aunque es pronto para datos definitivos. El precio es justo y el compromiso es real.',
-    product: 'Humus Premium Q´omer',
+    product: 'Humus de Lombriz',
     color: 'bg-violet-100 text-violet-800',
   },
   {
@@ -63,7 +63,7 @@ const REVIEWS: Review[] = [
     role: 'Profesor de Biología, UNSAAC',
     rating: 5,
     text: 'Excelente iniciativa de nuestros estudiantes. El modelo es sostenible y educativo. He recomendado el pack a algunos colegas con huertos pequeños.',
-    product: 'Humus Premium Q´omer',
+    product: 'Humus de Lombriz',
     color: 'bg-teal-100 text-teal-800',
   },
 ]
