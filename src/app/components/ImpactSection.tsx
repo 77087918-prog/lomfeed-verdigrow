@@ -1,3 +1,5 @@
+import type { LucideIcon } from 'lucide-react'
+import { BadgeCheck, Package, Recycle, Weight } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useInView } from '../hooks/useInView'
 import { Reveal } from './Reveal'
@@ -7,6 +9,7 @@ type Stat = {
   suffix: string
   label: string
   detail: string
+  icon: LucideIcon
 }
 
 const STATS: Stat[] = [
@@ -15,24 +18,28 @@ const STATS: Stat[] = [
     suffix: '+',
     label: 'Toneladas',
     detail: 'De residuos procesados en nuestro primer trimestre',
+    icon: Weight,
   },
   {
     value: 65,
     suffix: '%',
     label: 'Reducción',
     detail: 'De residuos desviados de vertederos en Cusco',
+    icon: Recycle,
   },
   {
     value: 2,
     suffix: '',
     label: 'Productos',
     detail: 'Líneas activas para huertos y pequeños productores',
+    icon: Package,
   },
   {
     value: 80,
     suffix: '%',
     label: 'Proceso',
     detail: 'Certificación orgánica en tramitación',
+    icon: BadgeCheck,
   },
 ]
 
@@ -67,7 +74,7 @@ function CountUp({ value, suffix, active }: { value: number; suffix: string; act
   return (
     <p className="font-heading text-5xl font-bold text-[var(--color-soft-sand)] md:text-6xl">
       {number}
-      <span className="ml-1 text-2xl text-[var(--color-warm-earth)] md:text-3xl">{suffix}</span>
+      <span className="ml-1 text-2xl text-[var(--color-terracotta)] md:text-3xl">{suffix}</span>
     </p>
   )
 }
@@ -89,7 +96,7 @@ export function ImpactSection() {
 
       <div className="mx-auto max-w-[1200px]">
         <Reveal className="section-head mx-auto max-w-3xl" as="section">
-          <p className="eyebrow !text-[var(--color-warm-earth)]">Impacto Medible</p>
+          <p className="eyebrow !text-[var(--color-terracotta)]">Impacto Medible</p>
           <h2 className="section-title !text-[var(--color-soft-sand)]">Nuestro Impacto</h2>
           <p className="section-subtitle !text-white/60">Diferenciadores que nos hacen únicos</p>
         </Reveal>
@@ -98,6 +105,9 @@ export function ImpactSection() {
           {STATS.map((stat, index) => (
             <Reveal key={stat.label} delay={index * 100}>
               <article className="rounded-2xl border border-white/10 bg-white/6 px-6 py-8 backdrop-blur-sm">
+                <span className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-[rgba(193,95,60,0.16)] text-[var(--color-terracotta)]">
+                  <stat.icon size={28} strokeWidth={2} />
+                </span>
                 <CountUp value={stat.value} suffix={stat.suffix} active={isInView} />
                 <p className="mt-3 text-sm font-semibold uppercase tracking-[0.12em] text-white/50">
                   {stat.label}

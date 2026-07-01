@@ -1,8 +1,8 @@
 import { Clock3, Globe, Handshake, Leaf, Mail, MapPin, Phone } from 'lucide-react'
 
 const productLinks = [
-  'Humus Premium Q´omer',
-  'Lombrices rojas californianas',
+  'Humus de Lombriz',
+  'Lombrices Secas',
   'Tienda en línea',
   'Consulta completa',
 ]

@@ -15,6 +15,8 @@ import {
   Trash2,
 } from 'lucide-react'
 import { type FormEvent, useMemo, useState } from 'react'
+import humusImage from '../../assets/humus-de-lombriz.jpg'
+import lombricesImage from '../../assets/lombrices-secas.jpg'
 import { showToast } from '../hooks/useToast'
 import { ImageWithFallback } from './ImageWithFallback'
 
@@ -59,14 +61,12 @@ type Shipping = {
 const PRODUCTS: StoreProduct[] = [
   {
     id: 'humus',
-    name: 'Humus Premium Q´omer',
-    badge: 'Fertilizante orgánico',
+    name: 'Humus de Lombriz',
+    badge: 'Abono orgánico natural',
     description:
-      'Humus bioactivo de alta pureza. Ideal para horticultura, viveros, jardines y cultivos intensivos. Mejora estructura del suelo y retención hídrica.',
-    image:
-      'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80',
-    fallback:
-      'https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=80',
+      'Abono orgánico 100% natural que mejora la estructura del suelo y aporta nutrientes esenciales. Ideal para horticultura, viveros, jardines y cultivos.',
+    image: humusImage,
+    fallback: humusImage,
     icon: 'leaf',
     variants: [
       { id: 'h5', label: 'Bolsa 5 kg', price: 18 },
@@ -82,25 +82,23 @@ const PRODUCTS: StoreProduct[] = [
   },
   {
     id: 'lombrices',
-    name: 'Lombrices rojas californianas',
-    badge: 'Lombriz viva',
+    name: 'Lombrices Secas',
+    badge: 'Alto en proteína',
     description:
-      'Eisenia foetida lista para compostaje doméstico, huertos urbanos y producción continua de vermicompost. Envío seguro en sustrato húmedo.',
-    image:
-      'https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?auto=format&fit=crop&w=900&q=80',
-    fallback:
-      'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80',
+      'Fuente natural de proteína como alimento complementario para aves, peces y reptiles. 100% natural, sin aditivos ni químicos. Producto peruano.',
+    image: lombricesImage,
+    fallback: lombricesImage,
     icon: 'package',
     variants: [
-      { id: 'l500', label: '500 gramos (~500)', price: 28 },
-      { id: 'l1k', label: '1 millar (1,000)', price: 48 },
-      { id: 'l5k', label: '5 millares (5,000)', price: 210 },
-      { id: 'l10k', label: '10 millares (10,000)', price: 380 },
+      { id: 'l250', label: 'Envase 250 g', price: 28 },
+      { id: 'l500', label: 'Envase 500 g', price: 48 },
+      { id: 'l2k', label: 'Bolsa 2 kg', price: 210 },
+      { id: 'l5k', label: 'Bolsa 5 kg', price: 380 },
     ],
     features: [
-      'Alta tasa reproductiva',
-      'Envío en sustrato húmedo',
-      'Adaptadas al clima peruano',
+      '100% natural, sin aditivos ni químicos',
+      'Alto contenido de proteína',
+      'Ideal para aves, peces y reptiles',
     ],
   },
 ]
@@ -315,8 +313,8 @@ export function StorePage({ onBack }: { onBack: () => void }) {
       next = addOrIncrement(next, {
         productId: 'lombrices',
         productName: PRODUCTS[1].name,
-        variantId: 'l500',
-        variantLabel: '500 gramos (~500)',
+        variantId: 'l250',
+        variantLabel: 'Envase 250 g',
         price: 28,
         qty: 1,
       })
@@ -511,11 +509,10 @@ export function StorePage({ onBack }: { onBack: () => void }) {
             <div className="sm:flex-1">
               <p className="font-heading inline-flex items-center gap-2 text-xl font-bold">
                 <Leaf size={18} />
-                Pack Iniciador de Vermicultura
+                Pack Q´omer
               </p>
               <p className="mt-1 text-sm text-white/75">
-                Humus 5 kg + Lombrices 500 g — todo lo que necesitas para tu
-                primer compostero en casa.
+                Humus de Lombriz 5 kg + Lombrices Secas 250 g — nutre tu huerto y alimenta a tus animales.
               </p>
             </div>
             <button

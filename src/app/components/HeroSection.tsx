@@ -32,14 +32,14 @@ export function HeroSection() {
             </h1>
 
             <p className="body-copy mx-auto mt-6 max-w-xl text-lg leading-relaxed">
-              Producimos humus premium y lombrices rojas para agricultores, viveros
+              Producimos Humus de Lombriz y Lombrices Secas para agricultores, viveros
               y hogares en todo el Peru, con procesos tecnicos y enfoque sostenible.
             </p>
 
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
               <button
                 type="button"
-                className="btn-primary inline-flex items-center justify-center gap-2"
+                className="btn-accent inline-flex items-center justify-center gap-2"
                 onClick={() => goTo('productos')}
               >
                 Explorar Productos <ArrowRight size={16} />

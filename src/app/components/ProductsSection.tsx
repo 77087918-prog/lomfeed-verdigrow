@@ -1,4 +1,6 @@
 import { ArrowRight, CheckCircle2, Leaf } from 'lucide-react'
+import humusImage from '../../assets/humus-de-lombriz.jpg'
+import lombricesImage from '../../assets/lombrices-secas.jpg'
 import { ImageWithFallback } from './ImageWithFallback'
 import { Reveal } from './Reveal'
 
@@ -18,41 +20,37 @@ type Product = {
 const PRODUCTS: Product[] = [
   {
     id: 'humus',
-    name: 'Humus Premium Q´omer',
-    badge: 'Fertilizante orgánico',
+    name: 'Humus de Lombriz',
+    badge: 'Abono orgánico natural',
     description:
-      'Humus bioactivo de alta pureza para mejorar estructura del suelo, retención hídrica y vigor radicular. Disponible en bolsas de 5 kg hasta sacos de 100 kg.',
+      'Abono orgánico 100% natural que mejora la estructura del suelo y aporta nutrientes esenciales para tus cultivos. Presentación en bolsa de 1 kg.',
     priceFrom: 18,
-    unit: 'bolsa 5 kg',
-    image:
-      'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1200&q=80',
-    fallback:
-      'https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1200&q=80',
+    unit: 'bolsa 1 kg',
+    image: humusImage,
+    fallback: humusImage,
     features: [
-      'Alta concentración de nutrientes',
-      'pH balanceado para cultivos sensibles',
-      'Producción local con trazabilidad',
+      'Mejora la estructura del suelo',
+      'Aporta nutrientes esenciales',
+      '100% natural y ecológico',
     ],
-    valueTags: ['Suelo vivo', 'Rendimiento estable', 'Producción peruana'],
+    valueTags: ['Ecológico', 'Sostenible', 'Mejora la nutrición'],
   },
   {
     id: 'lombrices',
-    name: 'Lombrices rojas californianas',
-    badge: 'Lombriz viva',
+    name: 'Lombrices Secas',
+    badge: 'Alto en proteína',
     description:
-      'Lote vivo Eisenia foetida para compostaje acelerado, vermicultura y producción continua de humus. Desde 500 g hasta 10 millares, entregados en sustrato húmedo.',
+      'Fuente natural de proteína como alimento complementario para aves, peces y reptiles. 100% natural, sin aditivos ni químicos. Producto peruano.',
     priceFrom: 28,
-    unit: '500 gramos',
-    image:
-      'https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?auto=format&fit=crop&w=1200&q=80',
-    fallback:
-      'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80',
+    unit: 'envase',
+    image: lombricesImage,
+    fallback: lombricesImage,
     features: [
-      'Alta tasa de reproducción',
-      'Adaptación al clima de la sierra y costa',
-      'Selección técnica por rendimiento',
+      '100% natural, sin aditivos ni químicos',
+      'Alto contenido de proteína',
+      'Alimento para aves, peces y reptiles',
     ],
-    valueTags: ['Compostaje rápido', 'Ecosistema activo', 'Base para humus'],
+    valueTags: ['Alto en proteína', 'Sin químicos', 'Producto peruano'],
   },
 ]
 
@@ -67,8 +65,8 @@ export function ProductsSection({ onGoToStore }: { onGoToStore: () => void }) {
           <p className="eyebrow">Nuestros productos</p>
           <h2 className="section-title">Dos productos, una misión</h2>
           <p className="section-subtitle">
-            Humus bioactivo y lombrices vivas para transformar tu suelo y hacer
-            crecer tu cultivo desde adentro.
+            Humus de lombriz para nutrir tu suelo y lombrices secas como fuente
+            natural de proteína para tus animales.
           </p>
         </Reveal>
 
@@ -144,11 +142,11 @@ export function ProductsSection({ onGoToStore }: { onGoToStore: () => void }) {
           <div className="sm:flex-1">
             <p className="font-heading inline-flex items-center gap-2 text-xl font-bold">
               <Leaf size={18} />
-              Pack Iniciador de Vermicultura
+              Compra directa y pedidos por volumen
             </p>
             <p className="mt-1 text-sm text-white/75">
-              Combina Humus 5 kg + Lombrices 500 g para empezar tu compostero en
-              casa. Disponible en la tienda.
+              Lleva Humus de Lombriz y Lombrices Secas al por menor o solicita
+              pedidos mayores. Disponible en la tienda.
             </p>
           </div>
           <button
