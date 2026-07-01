@@ -1,0 +1,261 @@
+@theme {
+  --color-vv-forest: #1e4632;
+  --color-vv-forest-deep: #14311f;
+  --color-vv-moss: #4a7c47;
+  --color-vv-clay: #c25b39;
+  --color-vv-clay-deep: #a5462a;
+  --color-vv-maize: #e0a428;
+  --color-vv-purple: #6d2b50;
+  --color-vv-cream: #f8f3e7;
+  --color-vv-sand: #efe4cd;
+  --color-vv-ink: #1b2a1a;
+  --color-vv-ink-soft: #4f5f48;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', 'Segoe UI', sans-serif;
+  --font-label: 'Space Grotesk', 'Segoe UI', sans-serif;
+}
+
+/* ── Base for the Valle Sagrado storefront ─────────────────────── */
+.vv {
+  font-family: var(--font-body);
+  color: var(--color-vv-ink);
+  background-color: var(--color-vv-cream);
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  overflow-x: hidden;
+}
+
+.vv-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+}
+
+.vv-label {
+  font-family: var(--font-label);
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-weight: 500;
+  font-size: 0.72rem;
+}
+
+/* Andean weaving / terrace texture used as section backdrop */
+.vv-weave {
+  background-image:
+    repeating-linear-gradient(
+      135deg,
+      rgba(109, 43, 80, 0.05) 0 2px,
+      transparent 2px 22px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(30, 70, 50, 0.05) 0 2px,
+      transparent 2px 22px
+    );
+}
+
+.vv-grain {
+  position: relative;
+}
+
+.vv-grain::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.5;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(224, 164, 40, 0.1) 0 3px, transparent 3px 40px),
+    radial-gradient(circle at 82% 30%, rgba(194, 91, 57, 0.08) 0 3px, transparent 3px 44px),
+    radial-gradient(circle at 40% 88%, rgba(30, 70, 50, 0.07) 0 2px, transparent 2px 36px);
+}
+
+/* ── Buttons ───────────────────────────────────────────────────── */
+.vv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  border-radius: 999px;
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.9rem 1.7rem;
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease,
+    background-color 0.28s ease, color 0.28s ease;
+  text-decoration: none;
+}
+
+.vv-btn-solid {
+  background: var(--color-vv-forest);
+  color: var(--color-vv-cream);
+  box-shadow: 0 12px 26px rgba(20, 49, 31, 0.28);
+}
+
+.vv-btn-solid:hover {
+  transform: translateY(-3px);
+  background: var(--color-vv-forest-deep);
+  box-shadow: 0 18px 34px rgba(20, 49, 31, 0.36);
+}
+
+.vv-btn-clay {
+  background: var(--color-vv-clay);
+  color: #fff;
+  box-shadow: 0 12px 26px rgba(165, 70, 42, 0.32);
+}
+
+.vv-btn-clay:hover {
+  transform: translateY(-3px);
+  background: var(--color-vv-clay-deep);
+  box-shadow: 0 18px 34px rgba(165, 70, 42, 0.42);
+}
+
+.vv-btn-ghost {
+  background: transparent;
+  color: var(--color-vv-forest);
+  border: 1.5px solid rgba(30, 70, 50, 0.35);
+}
+
+.vv-btn-ghost:hover {
+  transform: translateY(-3px);
+  background: rgba(30, 70, 50, 0.06);
+  border-color: var(--color-vv-forest);
+}
+
+.vv-btn-cream {
+  background: var(--color-vv-cream);
+  color: var(--color-vv-forest);
+}
+
+.vv-btn-cream:hover {
+  transform: translateY(-3px);
+  background: #fffaf0;
+}
+
+/* ── Chips / pills ─────────────────────────────────────────────── */
+.vv-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 999px;
+  border: 1px solid rgba(30, 70, 50, 0.18);
+  background: rgba(255, 255, 255, 0.7);
+  padding: 0.5rem 0.9rem;
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-vv-forest);
+  font-weight: 500;
+}
+
+/* ── Product card ──────────────────────────────────────────────── */
+.vv-card {
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(30, 70, 50, 0.08);
+  box-shadow: 0 10px 26px rgba(20, 40, 26, 0.07);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+}
+
+.vv-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 44px rgba(20, 40, 26, 0.15);
+}
+
+.vv-card-img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vv-card:hover .vv-card-img {
+  transform: scale(1.07);
+}
+
+/* ── Reveal on scroll ──────────────────────────────────────────── */
+.vv-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.vv-revealed {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
+}
+
+/* ── Marquee ───────────────────────────────────────────────────── */
+.vv-marquee {
+  width: max-content;
+  animation: vvMarquee 32s linear infinite;
+}
+
+.vv-marquee-view:hover .vv-marquee {
+  animation-play-state: paused;
+}
+
+@keyframes vvMarquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ── Cart drawer ───────────────────────────────────────────────── */
+.vv-drawer {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vv-toast {
+  animation: vvToast 0.3s cubic-bezier(0.34, 1.45, 0.64, 1) both;
+}
+
+@keyframes vvToast {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ── Section rhythm ────────────────────────────────────────────── */
+.vv-section {
+  padding-top: clamp(72px, 9vw, 120px);
+  padding-bottom: clamp(72px, 9vw, 120px);
+}
+
+.vv-h2 {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--color-vv-forest-deep);
+  margin: 0;
+}
+
+.vv-lead {
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.72;
+  color: var(--color-vv-ink-soft);
+}
+
+/* Divider that evokes Andean terraces */
+.vv-terrace {
+  height: 10px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-vv-clay) 0 26px,
+    var(--color-vv-maize) 26px 52px,
+    var(--color-vv-forest) 52px 78px,
+    var(--color-vv-purple) 78px 104px
+  );
+}
+
+@media (max-width: 767px) {
+  .vv-label { letter-spacing: 0.2em; }
+}
